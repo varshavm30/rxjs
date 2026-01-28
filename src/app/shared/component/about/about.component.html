@@ -1,0 +1,37 @@
+<div class="row">
+    <div class="col-md-4 mb-4 ">
+        <h2 class="bg-danger text-center">Skills</h2>
+        <ul class="list-group">
+            <li class="list-group-item text-center" *ngFor="let skill of skillArr">
+               {{skill}}
+            </li>
+        </ul>
+    </div>
+
+    <div class="col-md-4  mb-4">
+           <h2 class="bg-danger text-center">UpperCase Skill</h2>
+        <ul class="list-group">
+            <li class="list-group-item text-center" *ngFor="let skill of upperCaseArr ">
+               {{skill}}
+            </li>
+        </ul>
+    </div>
+
+
+     <div class="col-md-4 mb-4 ">
+           <h2 class="bg-danger text-center">Game Names</h2>
+        <ul class="list-group">
+            <li class="list-group-item text-center" *ngFor="let game of gameArr ">
+               {{game}}
+            </li>
+        </ul>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <h2 class="bg-danger">Cities</h2>
+        <label for="city">City Name</label>
+        <select name="city" id="city" class="form-control">
+            <option [value]="city"*ngFor="let city of cityarr">{{city}}</option>
+        </select>
+    </div>
+</div>
